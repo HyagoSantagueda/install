@@ -1,0 +1,2 @@
+VERSAO=5.3.3
+URL=https://github.com/HyagoSantagueda/install/releases/download/Estavel/pdv.deb
